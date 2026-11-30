@@ -1,3 +1,5 @@
+🎓 B.E. Electronics & Communication Engineering — VKIT 📍 Bengaluru, Karnataka
+🔍 Open to entry-level Embedded Systems / Python / Linux Systems roles
 # 💫 About Me:
 Hi, I'm Sinchana K N!<br><br>🎓 Electronics and Communication Engineering (ECE) student at VKIT, Bengaluru, graduating in 2026.<br><br>💻 I am passionate about programming, software development, and embedded systems. I enjoy learning new technologies, solving programming problems, and building projects that strengthen my technical skills.<br><br>🛠️ Technical Skills<br><br>Languages: C, C++, Python<br><br>Domain: Electronics & Communication, Embedded Systems<br><br>Interests: Programming, Problem Solving, Software Development<br><br>🚀 Currently<br><br>Improving my programming and problem-solving skills.<br><br>Exploring new technologies and building projects.<br><br>Learning and growing as a developer.<br><br>✨ Always curious, always learning, and always building!
 
