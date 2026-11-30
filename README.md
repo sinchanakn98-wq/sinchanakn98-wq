@@ -1,3 +1,5 @@
+ HI, I'm Sinchana KN
+
 🎓 B.E. Electronics & Communication Engineering — VKIT 📍 Bengaluru, Karnataka
 🔍 Open to entry-level Embedded Systems / Python / Linux Systems roles
 # 💫 About Me:
